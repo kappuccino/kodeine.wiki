@@ -1,3 +1,3 @@
 Welcome to the kodeine wiki!
 
-[Paul](paul.md)
+[Paul](wiki/paul)
