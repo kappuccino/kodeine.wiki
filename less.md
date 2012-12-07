@@ -15,6 +15,3 @@ Un fichier <code>config-less.less</code> contient la liste des MASTER
 </pre>
 
 quand on lance le script depuis phpStorm, le scipt node remonte l'arborescence pour trouver le fichier de config le plus haut (dossier parent), si aucun n'est trouver, le fichier est compiler
-
-## Image
-![](img/06-tantalization-simon-bolz.jpeg)
